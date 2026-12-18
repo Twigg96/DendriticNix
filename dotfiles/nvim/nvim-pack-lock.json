@@ -1,0 +1,128 @@
+{
+  "plugins": {
+    "autosave": {
+      "rev": "141e5b4cb5df51e659fc039e25d227360f4dffcd",
+      "src": "https://github.com/okuuva/auto-save.nvim"
+    },
+    "blink": {
+      "rev": "548789e0c5c799405d78fca3c89b2f855c1e5d10",
+      "src": "https://github.com/saghen/blink.cmp"
+    },
+    "blink-lib": {
+      "rev": "e53ebc7dbb1794c97788c85c7c6100c0403ff586",
+      "src": "https://github.com/saghen/blink.lib"
+    },
+    "blink.cmp": {
+      "rev": "548789e0c5c799405d78fca3c89b2f855c1e5d10",
+      "src": "https://github.com/saghen/blink.cmp"
+    },
+    "blink.lib": {
+      "rev": "e53ebc7dbb1794c97788c85c7c6100c0403ff586",
+      "src": "https://github.com/saghen/blink.lib"
+    },
+    "catppuccin": {
+      "rev": "edefef779ab08ce1a4a404713e3012b0d202bd35",
+      "src": "https://github.com/catppuccin/nvim"
+    },
+    "conform": {
+      "rev": "d016443b1275c990cb7b278777e1129ee403191f",
+      "src": "https://github.com/stevearc/conform.nvim"
+    },
+    "devicons": {
+      "rev": "f7a6f1276208888ccea56ffb0f28cf4262b6b3ba",
+      "src": "https://github.com/nvim-tree/nvim-web-devicons"
+    },
+    "flash": {
+      "rev": "5f0f270fdc7c5b0c21d903ee85b9cb06f2ac636a",
+      "src": "https://github.com/folke/flash.nvim"
+    },
+    "lazydev": {
+      "rev": "ff2cbcba459b637ec3fd165a2be59b7bbaeedf0d",
+      "src": "https://github.com/folke/lazydev.nvim"
+    },
+    "lazydev.nvim": {
+      "rev": "ff2cbcba459b637ec3fd165a2be59b7bbaeedf0d",
+      "src": "https://github.com/folke/lazydev.nvim"
+    },
+    "lint": {
+      "rev": "232133d6aac0863e839abd81260c37da4c03f051",
+      "src": "https://github.com/mfussenegger/nvim-lint"
+    },
+    "lspconfig": {
+      "rev": "be6090fa2c89e96c41a57daa7831e4061550ed2c",
+      "src": "https://github.com/neovim/nvim-lspconfig"
+    },
+    "lualine": {
+      "rev": "221ce6b2d999187044529f49da6554a92f740a96",
+      "src": "https://github.com/nvim-lualine/lualine.nvim"
+    },
+    "lualine-time": {
+      "rev": "8838875e2e787293bb905d23dbb91ef4bde188ea",
+      "src": "https://github.com/archibate/lualine-time"
+    },
+    "mini": {
+      "rev": "98aa0d6f01bc3f25f6849fbfccbf5c9644803ce3",
+      "src": "https://github.com/echasnovski/mini.nvim"
+    },
+    "noice": {
+      "rev": "7bfd942445fb63089b59f97ca487d605e715f155",
+      "src": "https://github.com/folke/noice.nvim"
+    },
+    "notify": {
+      "rev": "8701bece920b38ea289b457f902e2ad184131a5d",
+      "src": "https://github.com/rcarriga/nvim-notify"
+    },
+    "nui": {
+      "rev": "10fc361835c856ba4233ef5ea135b919bf3dce97",
+      "src": "https://github.com/MunifTanjim/nui.nvim"
+    },
+    "nvim-lspconfig": {
+      "rev": "be6090fa2c89e96c41a57daa7831e4061550ed2c",
+      "src": "https://github.com/neovim/nvim-lspconfig"
+    },
+    "plenary": {
+      "rev": "74b06c6c75e4eeb3108ec01852001636d85a932b",
+      "src": "https://github.com/nvim-lua/plenary.nvim"
+    },
+    "remember": {
+      "rev": "83bc26a11af95527554a5a0168ee042808535bd8",
+      "src": "https://github.com/vladdoster/remember.nvim"
+    },
+    "scrolleof": {
+      "rev": "e5199e8036420d2a1d56f54b5e4a85cd21692237",
+      "src": "https://github.com/Aasim-A/scrollEOF.nvim"
+    },
+    "telescope": {
+      "rev": "1e1bab730218eaf97fce743be3f56e51075928ac",
+      "src": "https://github.com/nvim-telescope/telescope.nvim"
+    },
+    "telescope-file-browser": {
+      "rev": "3610dc7dc91f06aa98b11dca5cc30dfa98626b7e",
+      "src": "https://github.com/nvim-telescope/telescope-file-browser.nvim"
+    },
+    "telescope-fzf": {
+      "rev": "b25b749b9db64d375d782094e2b9dce53ad53a40",
+      "src": "https://github.com/nvim-telescope/telescope-fzf-native.nvim"
+    },
+    "telescope-nerdy": {
+      "rev": "313260b2dd2054b6fc7327fe70f3e0aa06aa7cb8",
+      "src": "https://github.com/2kabhishek/nerdy.nvim"
+    },
+    "telescope-symbols": {
+      "rev": "a6d0127a53d39b9fc2af75bd169d288166118aec",
+      "src": "https://github.com/nvim-telescope/telescope-symbols.nvim"
+    },
+    "telescope-ui-select": {
+      "rev": "6e51d7da30bd139a6950adf2a47fda6df9fa06d2",
+      "src": "https://github.com/nvim-telescope/telescope-ui-select.nvim"
+    },
+    "treesitter": {
+      "rev": "194492ac65136f5ad94e1815624cc8c2c59851c1",
+      "src": "https://github.com/nvim-treesitter/nvim-treesitter"
+    },
+    "vimade": {
+      "rev": "bc6e2d3031b81de39e7b48d20f62ea716a97446d",
+      "src": "https://github.com/tadaa/vimade"
+    }
+  }
+}
