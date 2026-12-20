@@ -35,6 +35,12 @@
         push.autoSetupRemote = true;
       };
     };
+    programs.ssh = {
+      startAgent = true;
+      extraConfig = ''            
+        				AddKeystoAgent yes
+      '';
+    };
 
     # Helps Windows machines discover your NixOS SMB share
     services.samba-wsdd = {
