@@ -13,6 +13,7 @@
       basedpyright
       lua-language-server
       go
+      gcc
     ];
   };
 }
