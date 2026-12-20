@@ -37,7 +37,7 @@
     };
     programs.ssh = {
       startAgent = true;
-      extraConfig = ''            
+      extraConfig = ''              
         				AddKeystoAgent yes
       '';
     };
@@ -53,9 +53,11 @@
       enable = true;
       nssmdns4 = true;
       openFirewall = true;
-      publish = {
-        enable = true;
-        userServices = true;
+      settings = {
+        publish = {
+          "disable-publishing" = true;
+          publish-addresses = false;
+        };
       };
       extraServiceFiles."smb.service" = ''
         <?xml version="1.0" standalone='no'?><!--*-nxml-*-->

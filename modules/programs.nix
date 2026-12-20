@@ -12,6 +12,7 @@
       black
       basedpyright
       lua-language-server
+      go
     ];
   };
 }
