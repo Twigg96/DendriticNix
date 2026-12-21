@@ -14,6 +14,10 @@
       lua-language-server
       go
       gcc
+      kdePackages.kio-extras
+      samba
+      sddm-astronaut
+      kdePackages.qtmultimedia
     ];
   };
 }

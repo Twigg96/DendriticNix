@@ -37,7 +37,7 @@
     };
     programs.ssh = {
       startAgent = true;
-      extraConfig = ''              
+      extraConfig = ''            
         				AddKeystoAgent yes
       '';
     };
